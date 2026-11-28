@@ -1,0 +1,52 @@
+
+File: core.o
+
+Symbol table '.symtab' contains 13 entries:
+   Num:    Value          Size Type    Bind   Vis      Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS core.c
+     2: 0000000000000000     0 SECTION LOCAL  DEFAULT    1 .text
+     3: 0000000000000000     0 SECTION LOCAL  DEFAULT    4 .bss
+     4: 0000000000000000 50000 OBJECT  LOCAL  DEFAULT    4 large_buffer
+     5: 0000000000000000     0 SECTION LOCAL  DEFAULT    5 .rodata
+     6: 0000000000000000    18 FUNC    LOCAL  DEFAULT    1 internal_cleanup
+     7: 0000000000000000     4 OBJECT  GLOBAL DEFAULT    3 system_mode
+     8: 0000000000000020  4000 OBJECT  GLOBAL DEFAULT    3 config_table
+     9: 0000000000000000     8 OBJECT  GLOBAL DEFAULT    6 welcome_msg
+    10: 0000000000000020    30 OBJECT  GLOBAL DEFAULT    5 secret_token
+    11: 0000000000000012    52 FUNC    GLOBAL DEFAULT    1 print_status
+    12: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND printf
+
+File: legacy.o
+
+Symbol table '.symtab' contains 8 entries:
+   Num:    Value          Size Type    Bind   Vis      Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS legacy.c
+     2: 0000000000000000     0 SECTION LOCAL  DEFAULT    1 .text
+     3: 0000000000000000     0 SECTION LOCAL  DEFAULT    4 .bss
+     4: 0000000000000000     4 OBJECT  LOCAL  DEFAULT    4 legacy_counter
+     5: 0000000000000000    26 FUNC    LOCAL  DEFAULT    1 legacy_helper
+     6: 0000000000000004     4 OBJECT  GLOBAL DEFAULT  COM system_mode
+     7: 000000000000001a    26 FUNC    GLOBAL DEFAULT    1 apply_legacy_patch
+
+File: hotfix.o
+
+Symbol table '.symtab' contains 5 entries:
+   Num:    Value          Size Type    Bind   Vis      Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS hotfix.c
+     2: 0000000000000000     0 SECTION LOCAL  DEFAULT    1 .text
+     3: 0000000000000001     4 OBJECT  GLOBAL DEFAULT  COM system_mode
+     4: 0000000000000000    39 FUNC    GLOBAL DEFAULT    1 apply_hotfix
+
+File: main.o
+
+Symbol table '.symtab' contains 6 entries:
+   Num:    Value          Size Type    Bind   Vis      Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS main.c
+     2: 0000000000000000     0 SECTION LOCAL  DEFAULT    1 .text
+     3: 0000000000000000    30 FUNC    GLOBAL DEFAULT    1 main
+     4: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND print_status
+     5: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND apply_hotfix

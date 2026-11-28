@@ -1,0 +1,25 @@
+System Initialized v1.0
+FLAG{b1nary_4rch4eology_2026}
+%s, Mode: %d
+GCC: (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+core.c
+large_buffer
+internal_cleanup
+system_mode
+config_table
+welcome_msg
+secret_token
+print_status
+printf
+.symtab
+.strtab
+.shstrtab
+.rela.text
+.data
+.bss
+.rodata
+.rela.data.rel.local
+.comment
+.note.GNU-stack
+.note.gnu.property
+.rela.eh_frame

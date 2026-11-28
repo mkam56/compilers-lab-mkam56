@@ -1,0 +1,25 @@
+
+core.o:
+0000000000000020 D config_table
+0000000000000000 t internal_cleanup
+0000000000000000 b large_buffer
+0000000000000012 T print_status
+                 U printf
+0000000000000020 R secret_token
+0000000000000000 D system_mode
+0000000000000000 D welcome_msg
+
+legacy.o:
+000000000000001a T apply_legacy_patch
+0000000000000000 b legacy_counter
+0000000000000000 t legacy_helper
+0000000000000004 C system_mode
+
+hotfix.o:
+0000000000000000 T apply_hotfix
+0000000000000004 C system_mode
+
+main.o:
+                 U apply_hotfix
+0000000000000000 T main
+                 U print_status

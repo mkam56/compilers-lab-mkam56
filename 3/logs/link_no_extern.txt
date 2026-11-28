@@ -1,0 +1,4 @@
+/usr/bin/ld: no_extern/main.o: in function `main':
+main.cpp:(.text+0x63): undefined reference to `get_lib_version()'
+/usr/bin/ld: main.cpp:(.text+0xb4): undefined reference to `dot_product(int const*, int const*, int)'
+collect2: error: ld returned 1 exit status

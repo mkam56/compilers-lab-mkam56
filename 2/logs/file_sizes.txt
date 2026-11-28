@@ -1,0 +1,4 @@
+core.o 6200 bytes
+legacy.o 1608 bytes
+hotfix.o 1456 bytes
+main.o 1448 bytes

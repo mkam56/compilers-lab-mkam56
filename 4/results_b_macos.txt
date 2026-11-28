@@ -1,0 +1,13 @@
+iterations=100000000 line=128 adjacent offsets=0,8 padded offsets=0,128
+adjacent addresses=0x16b87a580,0x16b87a588 padded addresses=0x16b87a400,0x16b87a480
+adjacent ms=980.351 pinned=0 CPUs start=-1,-1 end=-1,-1 counters OK
+padded ms=217.128 pinned=0 CPUs start=-1,-1 end=-1,-1 counters OK
+padded ms=215.895 pinned=0 CPUs start=-1,-1 end=-1,-1 counters OK
+adjacent ms=894.439 pinned=0 CPUs start=-1,-1 end=-1,-1 counters OK
+adjacent ms=943.362 pinned=0 CPUs start=-1,-1 end=-1,-1 counters OK
+padded ms=215.542 pinned=0 CPUs start=-1,-1 end=-1,-1 counters OK
+padded ms=217.743 pinned=0 CPUs start=-1,-1 end=-1,-1 counters OK
+adjacent ms=924.523 pinned=0 CPUs start=-1,-1 end=-1,-1 counters OK
+adjacent ms=933.215 pinned=0 CPUs start=-1,-1 end=-1,-1 counters OK
+padded ms=215.439 pinned=0 CPUs start=-1,-1 end=-1,-1 counters OK
+median adjacent=933.215 padded=215.895 speedup=4.32253 min adjacent=894.439 padded=215.439

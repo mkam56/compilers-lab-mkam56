@@ -1,0 +1,4 @@
+main.cpp:45:21: warning: taking address of packed member 'b' of class or structure 'PackedMixed' may result in an unaligned pointer value [-Waddress-of-packed-member]
+   45 |     int* address = &packed.b; // Намеренно: диагностика адреса невыровненного поля.
+      |                     ^~~~~~~~
+1 warning generated.

@@ -1,0 +1,2 @@
+System Initialized v1.0, Mode: 1
+System Initialized v1.0, Mode: 4407873

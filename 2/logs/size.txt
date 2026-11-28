@@ -1,0 +1,5 @@
+   text	   data	    bss	    dec	    hex	filename
+    266	   4040	  50000	  54306	   d422	core.o
+    172	      0	      4	    176	     b0	legacy.o
+    127	      0	      0	    127	     7f	hotfix.o
+    118	      0	      0	    118	     76	main.o

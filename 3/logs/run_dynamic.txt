@@ -1,0 +1,2 @@
+Library version: v2.4.1-release
+Dot product result: 32

@@ -1,0 +1,8 @@
+
+hotfix_no_common.o:
+0000000000000000 T apply_hotfix
+0000000000000000 B system_mode
+
+hotfix_fixed.o:
+0000000000000000 T apply_hotfix
+                 U system_mode

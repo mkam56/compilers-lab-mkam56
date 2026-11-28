@@ -1,0 +1,4 @@
+/usr/bin/ld: warning: alignment 1 of normal symbol `system_mode' in hotfix_no_common.o is smaller than 4 used by the common definition in legacy.o
+/usr/bin/ld: warning: NOTE: alignment discrepancies can cause real problems.  Investigation is advised.
+/usr/bin/ld: core.o:(.data+0x0): multiple definition of `system_mode'; hotfix_no_common.o:(.bss+0x0): first defined here
+collect2: error: ld returned 1 exit status

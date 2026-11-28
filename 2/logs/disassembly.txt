@@ -1,0 +1,105 @@
+
+core.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <internal_cleanup>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	c6 05 00 00 00 00 00 	mov    BYTE PTR [rip+0x0],0x0        # f <internal_cleanup+0xf>
+			a: R_X86_64_PC32	.bss-0x5
+   f:	90                   	nop
+  10:	5d                   	pop    rbp
+  11:	c3                   	ret
+
+0000000000000012 <print_status>:
+  12:	f3 0f 1e fa          	endbr64
+  16:	55                   	push   rbp
+  17:	48 89 e5             	mov    rbp,rsp
+  1a:	e8 e1 ff ff ff       	call   0 <internal_cleanup>
+  1f:	8b 15 00 00 00 00    	mov    edx,DWORD PTR [rip+0x0]        # 25 <print_status+0x13>
+			21: R_X86_64_PC32	system_mode-0x4
+  25:	48 8b 05 00 00 00 00 	mov    rax,QWORD PTR [rip+0x0]        # 2c <print_status+0x1a>
+			28: R_X86_64_PC32	welcome_msg-0x4
+  2c:	48 8d 0d 00 00 00 00 	lea    rcx,[rip+0x0]        # 33 <print_status+0x21>
+			2f: R_X86_64_PC32	.rodata+0x3a
+  33:	48 89 c6             	mov    rsi,rax
+  36:	48 89 cf             	mov    rdi,rcx
+  39:	b8 00 00 00 00       	mov    eax,0x0
+  3e:	e8 00 00 00 00       	call   43 <print_status+0x31>
+			3f: R_X86_64_PLT32	printf-0x4
+  43:	90                   	nop
+  44:	5d                   	pop    rbp
+  45:	c3                   	ret
+
+legacy.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <legacy_helper>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	8b 05 00 00 00 00    	mov    eax,DWORD PTR [rip+0x0]        # e <legacy_helper+0xe>
+			a: R_X86_64_PC32	.bss-0x4
+   e:	83 c0 01             	add    eax,0x1
+  11:	89 05 00 00 00 00    	mov    DWORD PTR [rip+0x0],eax        # 17 <legacy_helper+0x17>
+			13: R_X86_64_PC32	.bss-0x4
+  17:	90                   	nop
+  18:	5d                   	pop    rbp
+  19:	c3                   	ret
+
+000000000000001a <apply_legacy_patch>:
+  1a:	f3 0f 1e fa          	endbr64
+  1e:	55                   	push   rbp
+  1f:	48 89 e5             	mov    rbp,rsp
+  22:	e8 d9 ff ff ff       	call   0 <legacy_helper>
+  27:	c7 05 00 00 00 00 2a 	mov    DWORD PTR [rip+0x0],0x2a        # 31 <apply_legacy_patch+0x17>
+  2e:	00 00 00 
+			29: R_X86_64_PC32	system_mode-0x8
+  31:	90                   	nop
+  32:	5d                   	pop    rbp
+  33:	c3                   	ret
+
+hotfix.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <apply_hotfix>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	c6 05 00 00 00 00 41 	mov    BYTE PTR [rip+0x0],0x41        # f <apply_hotfix+0xf>
+			a: R_X86_64_PC32	system_mode-0x5
+   f:	c6 05 00 00 00 00 42 	mov    BYTE PTR [rip+0x0],0x42        # 16 <apply_hotfix+0x16>
+			11: R_X86_64_PC32	system_mode-0x4
+  16:	c6 05 00 00 00 00 43 	mov    BYTE PTR [rip+0x0],0x43        # 1d <apply_hotfix+0x1d>
+			18: R_X86_64_PC32	system_mode-0x3
+  1d:	c6 05 00 00 00 00 00 	mov    BYTE PTR [rip+0x0],0x0        # 24 <apply_hotfix+0x24>
+			1f: R_X86_64_PC32	system_mode-0x2
+  24:	90                   	nop
+  25:	5d                   	pop    rbp
+  26:	c3                   	ret
+
+main.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <main>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	e8 00 00 00 00       	call   d <main+0xd>
+			9: R_X86_64_PLT32	print_status-0x4
+   d:	e8 00 00 00 00       	call   12 <main+0x12>
+			e: R_X86_64_PLT32	apply_hotfix-0x4
+  12:	e8 00 00 00 00       	call   17 <main+0x17>
+			13: R_X86_64_PLT32	print_status-0x4
+  17:	b8 00 00 00 00       	mov    eax,0x0
+  1c:	5d                   	pop    rbp
+  1d:	c3                   	ret

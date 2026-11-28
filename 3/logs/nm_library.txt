@@ -1,0 +1,6 @@
+                 w _ITM_deregisterTMCloneTable
+                 w _ITM_registerTMCloneTable
+                 w __cxa_finalize
+                 w __gmon_start__
+000000000000110a T dot_product
+00000000000010f9 T get_lib_version

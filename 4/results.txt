@@ -1,0 +1,13 @@
+Mixed size=32 align=8 offsets=0,4,8,16,24
+PackedMixed size=16 align=1 offsets=0,1,5,6,14
+packed.b address=0x16d582651
+packed.b via memcpy=42
+N=10000000 Particle size=28
+run 1: AoS=10.410 ms SoA=6.640 ms
+run 2: AoS=10.343 ms SoA=6.748 ms
+run 3: AoS=10.036 ms SoA=7.092 ms
+run 4: AoS=9.792 ms SoA=6.962 ms
+run 5: AoS=9.744 ms SoA=6.642 ms
+median AoS=10.036 ms SoA=6.748 ms speedup=1.487
+min AoS=9.744 ms SoA=6.640 ms
+checksums AoS=15464631360.000 SoA=15464631360.000 all fields match
